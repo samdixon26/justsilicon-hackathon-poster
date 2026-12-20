@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123" viewBox="0 0 794 1123">
+  <defs>
+    <style>
+      .cream{fill:#e9e7dc}.ink{fill:#242820}.rust{fill:#b94f37}.white{fill:#f7f6ef}
+      .sans{font-family:Arial,Helvetica,sans-serif}.bold{font-weight:800}.heavy{font-weight:900}
+      .smallcaps{font:700 13px Arial,Helvetica,sans-serif;letter-spacing:3px}
+    </style>
+  </defs>
+  <rect width="794" height="1123" class="cream"/>
+  <!-- Brand header -->
+  <text x="38" y="82" class="ink sans heavy" font-size="50" letter-spacing="-2">justsilicon<tspan class="rust">.</tspan></text>
+  <text x="690" y="80" class="ink sans heavy" font-size="48">Si<tspan class="rust">.</tspan></text>
+  <!-- Hero block -->
+  <rect x="0" y="124" width="794" height="286" class="ink"/>
+  <path d="M794 124h-53l53 74z" class="rust"/>
+  <text x="39" y="158" class="white smallcaps">[EDITION / EVENT SERIES]</text>
+  <text x="36" y="221" class="white sans heavy" font-size="58" letter-spacing="-2">Imagine.</text>
+  <text x="36" y="279" class="white sans heavy" font-size="58" letter-spacing="-2">Build.</text>
+  <text x="36" y="337" class="white sans heavy" font-size="58" letter-spacing="-2">Make it real.</text>
+  <rect x="39" y="360" width="310" height="35" class="rust"/>
+  <text x="54" y="384" class="white sans bold" font-size="16" letter-spacing=".5">AI HACKATHON · [YEAR]</text>
+  <!-- Orbit mark -->
+  <g transform="translate(618 266)" fill="none" stroke="#e9e7dc" stroke-width="25">
+    <circle r="123" stroke-dasharray="188 23 61 22 125 23" transform="rotate(-18)"/>
+    <circle r="79" stroke-dasharray="101 19 79 19 86 20" transform="rotate(20)"/>
+    <circle r="34" stroke-width="24"/>
+  </g>
+  <circle cx="755" cy="157" r="13" class="rust"/>
+  <!-- Intro -->
+  <text x="38" y="456" class="ink sans heavy" font-size="35" letter-spacing="-1">[HACKATHON NAME]</text>
+  <text x="39" y="484" class="ink sans" font-size="17" opacity=".72">A  [DURATION]-hour innovation sprint for bold ideas and real-world impact.</text>
+  <!-- Details panel -->
+  <rect x="44" y="520" width="718" height="354" class="rust"/>
+  <rect x="38" y="514" width="718" height="354" class="ink"/>
+  <text x="57" y="556" class="white sans heavy" font-size="30" letter-spacing="-1">The essentials.</text>
+  <g class="rust">
+    <rect x="688" y="536" width="12" height="12"/><rect x="708" y="536" width="12" height="12"/><rect x="728" y="536" width="12" height="12"/>
+  </g>
+  <line x1="57" y1="572" x2="738" y2="572" stroke="#77796e" stroke-width="1"/>
+  <!-- Information cards -->
+  <g>
+    <rect x="57" y="589" width="326" height="74" class="cream"/><rect x="391" y="589" width="347" height="74" class="cream"/>
+    <rect x="57" y="674" width="326" height="74" class="cream"/><rect x="391" y="674" width="347" height="74" class="cream"/>
+    <rect x="57" y="759" width="326" height="74" class="cream"/><rect x="391" y="759" width="347" height="74" class="cream"/>
+  </g>
+  <!-- simple square icon tiles -->
+  <g><rect x="73" y="606" width="42" height="42" class="ink"/><rect x="84" y="617" width="20" height="20" class="rust"/>
+    <circle cx="414" cy="626" r="20" fill="none" stroke="#242820" stroke-width="7"/><circle cx="414" cy="626" r="5" class="rust"/>
+    <path d="M74 701h39v39H74z" class="rust"/><path d="M82 709h23v23H82z" class="ink"/>
+    <path d="M405 698h18v18h-18zm23 0h18v18h-18zm-23 23h18v18h-18z" class="ink"/><circle cx="437" cy="730" r="9" class="rust"/>
+    <path d="M73 786h42v42H73z" class="ink"/><path d="M80 793h28v7H80zm0 13h19v7H80zm0 13h25v7H80z" class="cream"/>
+    <circle cx="415" cy="796" r="6" class="rust"/><circle cx="451" cy="825" r="6" class="rust"/><path d="M415 796h17v15h19v14" fill="none" stroke="#242820" stroke-width="5"/>
+  </g>
+  <g class="ink sans">
+    <text x="130" y="617" class="bold" font-size="17">Themes</text><text x="130" y="641" font-size="14" opacity=".75">[THEMES / CHALLENGE AREAS]</text>
+    <text x="477" y="617" class="bold" font-size="17">Who can join?</text><text x="477" y="641" font-size="14" opacity=".75">[ELIGIBILITY] · Teams of [SIZE]</text>
+    <text x="130" y="702" class="bold" font-size="17">When</text><text x="130" y="726" font-size="14" opacity=".75">[EVENT DATES] · Apply by [DEADLINE]</text>
+    <text x="477" y="702" class="bold" font-size="17">Where</text><text x="477" y="726" font-size="14" opacity=".75">[CITY / VENUE] · [ONLINE / OFFLINE / HYBRID]</text>
+    <text x="130" y="787" class="bold" font-size="17">Prize pool</text><text x="130" y="811" font-size="14" opacity=".75">[PRIZE / REWARDS]</text>
+    <text x="477" y="787" class="bold" font-size="17">Hosted by</text><text x="477" y="811" font-size="14" opacity=".75">[ORGANIZER / PARTNERS]</text>
+  </g>
+  <!-- Callout / footer -->
+  <text x="39" y="912" class="rust smallcaps">IDEAS · TEAMS · PROTOTYPES</text>
+  <text x="38" y="953" class="ink sans heavy" font-size="34" letter-spacing="-1">Bring an idea. Leave with a build.</text>
+  <rect x="44" y="979" width="718" height="118" class="rust"/>
+  <rect x="38" y="973" width="718" height="118" class="ink"/>
+  <text x="56" y="1002" class="cream sans bold" font-size="13">READY TO TAKE PART?</text>
+  <text x="53" y="1041" class="white sans heavy" font-size="39" letter-spacing="-1">[REGISTER NOW]</text>
+  <text x="681" y="1042" class="white sans heavy" font-size="37">Si<tspan class="rust">.</tspan></text>
+  <line x1="57" y1="1056" x2="738" y2="1056" stroke="#77796e" stroke-width="1"/>
+  <text x="57" y="1080" class="cream sans bold" font-size="12" letter-spacing=".6">[WEBSITE / QR CODE]   ·   [CONTACT EMAIL]   ·   [SOCIAL HANDLE]</text>
+</svg>
